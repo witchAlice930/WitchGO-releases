@@ -4,7 +4,7 @@ WitchGO 是在 Windows 上使用的 Fate/Grand Order（FGO）自动出击程序�
 
 本仓库发布 Windows 打包版。当前版本是 [0.2.0](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.2.0)。
 
-作者：[witchAlice930](https://space.bilibili.com/47663666)
+作者：[b站_witchAlice930](https://space.bilibili.com/47663666)
 
 ## 功能介绍
 
