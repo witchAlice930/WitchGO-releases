@@ -2,7 +2,7 @@
 
 WitchGO 是在 Windows 上使用的 Fate/Grand Order（FGO）自动出击程序：连接模拟器或 ADB 设备，按队伍设置前往关卡、选择助战并自动战斗。
 
-本仓库发布 Windows 打包版。当前版本是 [0.2.1](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.2.1)。
+本仓库发布 Windows 打包版。当前版本是 [0.2.2](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.2.2)。
 
 作者：[b站_witchAlice930](https://space.bilibili.com/47663666)
 
@@ -22,7 +22,7 @@ WitchGO 是在 Windows 上使用的 Fate/Grand Order（FGO）自动出击程序�
 
 ## 使用教程
 
-1. 从 [发布页](https://github.com/witchAlice930/WitchGO-releases/releases) 下载 `WitchGO-0.2.1-win64.zip`（或当前版本的完整包），解压到任意目录。
+1. 从 [发布页](https://github.com/witchAlice930/WitchGO-releases/releases) 下载最近的完整包 `WitchGO-0.2.1-win64.zip`（见 [v0.2.1](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.2.1)），解压到任意目录；装好后用「版本更新」安装当前版本的 `WitchGO-0.2.2-update-win64.zip`。
 2. 打开解压出的 `WitchGO` 文件夹，运行 `WitchGO.exe`。设置和日志在程序旁边的 `config\`，队伍在 `teams\`（首次启动会生成示例），截图在 `captures\`，出击记录在 `runs\`。
 3. 启动模拟器后，在侧栏「连接」中点击查找设备，或使用「查找模拟器并连接」。启动时会自动连接上次使用的设备，可在「设置」里关闭。
 4. 打开「出击」页，选择或新建队伍，设置关卡和助战，再点「出击」。若已有 BBC（BBchannel·Witch）的队伍文件，可用顶栏「导入 BBC」导入；若有 Chaldea Laplace 分享链接，可用「导入 Chaldea」导入。导入 BBC 时关卡需在出击页另行选择。
