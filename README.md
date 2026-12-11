@@ -2,7 +2,7 @@
 
 WitchGO 是在 Windows 上使用的 Fate/Grand Order（FGO）自动出击程序：连接模拟器或 ADB 设备，按队伍设置前往关卡、选择助战并自动战斗。
 
-本仓库发布 Windows 打包版。当前版本是 [0.3.3](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.3.3)（只发布更新包）；完整包为 [0.3.0](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.3.0)。
+本仓库发布 Windows 打包版。当前版本是 [0.3.4](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.3.4)（只发布更新包）；完整包为 [0.3.0](https://github.com/witchAlice930/WitchGO-releases/releases/tag/v0.3.0)。
 
 作者：[b站_witchAlice930](https://space.bilibili.com/47663666)
 
